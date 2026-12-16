@@ -14,7 +14,7 @@ SOUL is an AI-assisted multilingual Islamic knowledge research platform built ar
 
 ## Development Status
 
-Version: v0.3.0-alpha
+Version: v0.3.1-alpha
 
 Local research prototype. Software distribution is separate from religious corpus publication. Independent scholarly verification is deferred, and public religious-content deployment remains blocked.
 
