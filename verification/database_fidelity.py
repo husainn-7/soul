@@ -73,7 +73,7 @@ def main():
     report=dict(files_checked=len(files),records_checked=checked,grading_entries_checked=grades_checked,errors=errors,fidelity_status='PASSED' if not errors else 'FAILED',religious_verification='PENDING',release_status='BLOCKED')
     (ROOT / 'logs/database_fidelity.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
     print()
-    print('KASHMIR - DATABASE FIDELITY AUDIT')
+    print('SOUL - DATABASE FIDELITY AUDIT')
     print('Files checked:',len(files))
     print('Records checked:',checked)
     print('Grading entries checked:',grades_checked)

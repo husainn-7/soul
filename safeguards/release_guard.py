@@ -3,7 +3,7 @@ class ReleaseBlockedError(PermissionError):
 
 
 def require_public_release():
-    raise ReleaseBlockedError('KASHMIR: Public retrieval is disabled pending independent textual verification, licensing clearance and scholarly review.')
+    raise ReleaseBlockedError('SOUL: Public retrieval is disabled pending independent textual verification, licensing clearance and scholarly review.')
 
 
 def require_local_access(client_host,host_header):

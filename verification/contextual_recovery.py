@@ -52,7 +52,7 @@ def main():
         raise RuntimeError('Recovery target accounting failed')
     output = LOGS / 'contextual_recovery.json'
     output.write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
-    print('KASHMIR - CONTEXTUAL RECOVERY v0.1.0')
+    print('SOUL - CONTEXTUAL RECOVERY v0.1.0')
     print('Targets accounted for:',len(results))
     for status,count in Counter(r['status'] for r in results).items():
         print(status,count)

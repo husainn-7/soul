@@ -27,7 +27,7 @@ def main():
         if actual!=expected or actual!=total:
             raise RuntimeError('Index accounting mismatch')
         target.commit()
-        print('KASHMIR - RESEARCH SEARCH INDEX')
+        print('SOUL - RESEARCH SEARCH INDEX')
         print('Expected records:',expected)
         print('Indexed records:',actual)
         print('Index integrity:',target.execute('PRAGMA integrity_check').fetchone()[0])

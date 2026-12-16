@@ -1,11 +1,11 @@
 @echo off
 cd /d "%~dp0"
-title KASHMIR - Global Islamic Knowledge Hub
+title SOUL - Global Islamic Knowledge Hub
 if not exist .venv\Scripts\python.exe goto missing
 chcp 65001 >nul
 set PYTHONUTF8=1
 echo ==========================================
-echo KASHMIR - Global Islamic Knowledge Hub
+echo SOUL - Global Islamic Knowledge Hub
 echo Knowledge is an Amanah.
 echo ==========================================
 echo Local research mode

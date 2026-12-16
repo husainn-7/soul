@@ -77,7 +77,7 @@ def main():
         conn.execute('PRAGMA foreign_keys=ON')
         conn.executescript(SCHEMA)
         tables=conn.execute('SELECT name FROM sqlite_master WHERE type=\'table\' ORDER BY name').fetchall()
-        print('KASHMIR - DATABASE INITIALIZATION v0.1.0')
+        print('SOUL - DATABASE INITIALIZATION v0.1.0')
         for table in tables:
             print('Created or available:',table[0])
         print('Database integrity:',conn.execute('PRAGMA integrity_check').fetchone()[0])

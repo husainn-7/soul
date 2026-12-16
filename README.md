@@ -1,4 +1,4 @@
-# KASHMIR
+# SOUL
 
 ## Global Islamic Knowledge Hub
 
@@ -10,7 +10,7 @@ Free Forever. No Advertisements. No Subscriptions.
 
 ## Overview
 
-KASHMIR is an AI-assisted multilingual Islamic knowledge research platform built around source-based retrieval of Prophetic narrations. It combines traditional textual preservation with modern information retrieval technology.
+SOUL is an AI-assisted multilingual Islamic knowledge research platform built around source-based retrieval of Prophetic narrations. It combines traditional textual preservation with modern information retrieval technology.
 
 ## Development Status
 
@@ -83,7 +83,7 @@ Source texts, translations and scholarly annotations remain subject to their res
 
 ## Religious Safeguards
 
-KASHMIR does not generate Hadith, fabricate translations, issue fatwas or determine religious authenticity. AI assists retrieval and ranking only. Original imported records remain preserved. Proposed textual corrections are not automatically approved.
+SOUL does not generate Hadith, fabricate translations, issue fatwas or determine religious authenticity. AI assists retrieval and ranking only. Original imported records remain preserved. Proposed textual corrections are not automatically approved.
 
 This system can make mistakes. Kindly seek guidance from qualified Islamic scholars in case of doubt.
 
@@ -123,4 +123,4 @@ To make Islamic knowledge more accessible while respecting its authenticity, sch
 
 ## Software Licence
 
-KASHMIR is source-available under the KASHMIR Non-Commercial Software Licence v1.0. Commercial exploitation is restricted. See LICENSE for details. Third-party content and dependencies remain subject to their respective licences.
+SOUL is source-available under the SOUL Non-Commercial Software Licence v1.0. Commercial exploitation is restricted. See LICENSE for details. Third-party content and dependencies remain subject to their respective licences.

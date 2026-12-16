@@ -59,14 +59,14 @@ def search(query,language=None,collection=None,limit=10):
         return results
 
 def main():
-    p=argparse.ArgumentParser(description='KASHMIR local research search')
+    p=argparse.ArgumentParser(description='SOUL local research search')
     p.add_argument('query')
     p.add_argument('--language',default='eng')
     p.add_argument('--collection',default=None)
     p.add_argument('--limit',type=int,default=5)
     args=p.parse_args()
     results=search(args.query,args.language,args.collection,args.limit)
-    print('KASHMIR - LOCAL RESEARCH SEARCH')
+    print('SOUL - LOCAL RESEARCH SEARCH')
     print('UNVERIFIED SOURCE MATERIAL - NOT RELIGIOUS GUIDANCE')
     print('Results:',len(results))
     for r in results:

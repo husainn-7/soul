@@ -173,14 +173,14 @@ def audit_file(path):
 
 def main():
     print("=" * 72)
-    print("KASHMIR - SOURCE INTEGRITY AUDITOR v0.1.0")
+    print("SOUL - SOURCE INTEGRITY AUDITOR v0.1.0")
     print("=" * 72)
 
     if not SOURCE.is_dir():
         raise SystemExit("ERROR: Source directory not found")
 
     report = {
-        "system": "KASHMIR",
+        "system": "SOUL",
         "audit_version": "0.1.0",
         "timestamp_utc": datetime.now(
             timezone.utc

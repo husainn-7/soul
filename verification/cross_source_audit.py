@@ -59,7 +59,7 @@ def reconcile(c):
 
 def main():
     print('=' * 72)
-    print('KASHMIR - CROSS-SOURCE RECONCILIATION v0.1.0')
+    print('SOUL - CROSS-SOURCE RECONCILIATION v0.1.0')
     print('=' * 72)
     results = []
     for c in COLLECTIONS:

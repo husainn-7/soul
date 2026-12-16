@@ -5,7 +5,7 @@ from fastapi.templating import Jinja2Templates
 from retrieval.keyword_search import search
 
 ROOT=Path(__file__).resolve().parents[1]
-app=FastAPI(title='KASHMIR - Global Islamic Knowledge Hub',version='0.1.0')
+app=FastAPI(title='SOUL - Global Islamic Knowledge Hub',version='0.1.0')
 app.mount('/static',StaticFiles(directory=ROOT / 'frontend/static'),name='static')
 templates=Jinja2Templates(directory=ROOT / 'frontend/templates')
 
@@ -15,7 +15,7 @@ def home(request: Request):
 
 @app.get('/api/health')
 def health():
-    return dict(project='KASHMIR',status='operational',mode='LOCAL_RESEARCH_ONLY',public_release='BLOCKED')
+    return dict(project='SOUL',status='operational',mode='LOCAL_RESEARCH_ONLY',public_release='BLOCKED')
 
 @app.get('/api/search')
 def search_hadith(q: str=Query(min_length=1,max_length=500),language: str='eng',collection: str='all',limit: int=Query(default=10,ge=1,le=50)):
